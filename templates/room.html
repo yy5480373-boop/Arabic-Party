@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<div id="party" data-code="{{ room.code }}">
+  <section class="room-head">
+    <div><p class="eyebrow">الغرفة</p><strong class="code" dir="ltr">{{ room.code }}</strong></div>
+    <div><p>اللاعب {{ player.name }}</p>{% if player.host %}<span class="badge">الهوست</span>{% endif %}</div>
+  </section>
+  <p id="connection" class="muted">جاري الاتصال...</p>
+  <p id="error" class="error" role="alert" hidden></p>
+  <div class="grid">
+    <div>
+      {% if player.host %}
+      <section id="host-panel">
+        <h2>تحكم الهوست</h2>
+        <p><a class="display-link" href="{% url 'display_room' room.code %}" target="_blank" rel="noopener">فتح شاشة العرض الكبيرة</a></p>
+        <label for="category">القسم</label>
+        <select id="category"></select>
+        <button id="open" type="button">عرض سؤال جديد</button>
+        <button id="reveal" class="secondary" type="button">كشف الإجابة وحساب النقاط</button>
+      </section>
+      {% endif %}
+      <section>
+        <p id="round-category" class="eyebrow">انتظار السؤال</p>
+        <h2 id="prompt">تابع السؤال على شاشة العرض</h2>
+        <p id="timer" class="muted"></p>
+        <p id="answer-count" class="muted"></p>
+        <div id="answer-form" hidden>
+          <label for="confidence">درجة الثقة</label>
+          <select id="confidence"></select>
+          <p>اضغط على زر إجابتك لإرسالها.</p>
+          <div id="options" class="options"></div>
+        </div>
+        <p id="result" class="total"></p>
+      </section>
+      {% if player.host %}
+      <section id="judging" hidden><h2>مراجعة الإجابات</h2><div id="judgment-list"></div></section>
+      {% endif %}
+    </div>
+    <section><h2>الترتيب المباشر</h2><ol id="scores"></ol></section>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{% static 'game/room.js' %}" defer></script>{% endblock %}

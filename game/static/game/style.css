@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Tahoma, Arial, sans-serif; background: #111429; color: #f3f3ff; line-height: 1.8; }
+header { background: #202343; padding: 16px max(5%, calc((100% - 1000px)/2)); display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+header a { color: #f6cb63; font-size: 1.4rem; font-weight: bold; text-decoration: none; }
+header span, .muted { color: #b6b9d2; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+section { background: #202343; border: 1px solid #363b64; border-radius: 16px; padding: 20px; margin-bottom: 18px; }
+h1, h2, p { margin-top: 0; }
+h1 { font-size: 2.3rem; margin-bottom: 8px; }
+.hero { background: linear-gradient(125deg, #403078, #1d4260); }
+.eyebrow { color: #f6cb63; font-weight: bold; margin-bottom: 4px; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, select, button { width: 100%; font: inherit; border-radius: 9px; padding: 10px 12px; }
+input, select { background: #14172d; color: white; border: 1px solid #545a84; }
+button { background: #f6cb63; color: #251b08; border: 0; font-weight: bold; cursor: pointer; margin-top: 12px; }
+button.secondary { background: #48427c; color: white; }
+button:disabled { opacity: .45; cursor: default; }
+hr { border: 0; border-top: 1px solid #454a71; margin: 24px 0; }
+.room-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.code { font-size: 1.8rem; letter-spacing: .14em; color: #f6cb63; user-select: all; }
+.badge { background: #48427c; padding: 4px 12px; border-radius: 20px; }
+.grid { display: grid; grid-template-columns: 1.7fr 1fr; gap: 18px; align-items: start; }
+.error { background: #51293a; color: #ffd4d4; border-radius: 8px; padding: 10px; }
+.total { color: #f6cb63; font-weight: bold; }
+ol { padding-right: 24px; }
+li { padding: 8px 2px; border-bottom: 1px solid #454a71; }
+.judge { border-top: 1px solid #454a71; padding: 10px 0; }
+.judge button { width: auto; margin: 4px; padding: 4px 10px; }
+[hidden] { display: none !important; }
+@media (max-width: 700px) { .grid { grid-template-columns: 1fr; gap: 0; } section { padding: 15px; } }
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.display-link { color: #f6cb63; }

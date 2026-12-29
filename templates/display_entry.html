@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+  <h1>شاشة العرض</h1>
+  <form method="get">
+    <label for="code">كود الغرفة</label>
+    <input id="code" name="code" maxlength="6" dir="ltr" required>
+    <button type="submit">فتح شاشة العرض</button>
+  </form>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+</section>
+{% endblock %}

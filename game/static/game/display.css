@@ -1,0 +1,14 @@
+.display-body { background: radial-gradient(ellipse at top, #38326d, #111429 75%); min-height: 100vh; }
+.display-body main { max-width: 1600px; margin: auto; padding: 2.5vw; }
+.display-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 2vh; }
+.display-top div { background: #202343; border: 1px solid #484b76; border-radius: 16px; padding: 12px 24px; text-align: center; }
+.display-top span { display: block; color: #b6b9d2; font-size: clamp(16px, 2vw, 30px); }
+.display-top strong { display: block; color: #f6cb63; font-size: clamp(30px, 4vw, 68px); line-height: 1.3; }
+.display-top .display-code { font-size: clamp(38px, 6vw, 100px); letter-spacing: .12em; }
+.display-question { min-height: 32vh; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.display-question h1 { font-size: clamp(30px, 4.5vw, 80px); line-height: 1.5; }
+.display-question .eyebrow, .display-question .total { font-size: clamp(20px, 2.5vw, 42px); }
+.display-recent h2 { font-size: clamp(22px, 2.5vw, 42px); }
+#recent { display: flex; flex-wrap: wrap; gap: 12px; }
+.recent-card { background: #48427c; border-radius: 14px; padding: 12px 20px; font-size: clamp(18px, 2vw, 34px); }
+.recent-card strong { color: #f6cb63; }
